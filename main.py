@@ -20,6 +20,11 @@ def main() -> int:
     if not LINE.strip() or len(LINE) > 280:
         print("entry line fails the 1-280 char gate", file=sys.stderr)
         return 1
+    # A one-liner must be printable text: reject control characters that
+    # would break the sealed gate or the grader's text read.
+    if any(ord(ch) < 32 and ch not in "\t" for ch in LINE):
+        print("entry line contains a control character", file=sys.stderr)
+        return 1
     out_dir = os.environ.get("MAKEFUN_OUTPUT_DIR") or "/output"
     try:
         os.makedirs(out_dir, exist_ok=True)
