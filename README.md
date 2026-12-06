@@ -4,7 +4,7 @@
 [![rank](https://make.fun/badge/u-quick-wren-74-4139-what-you-d-do-with-your-last-100-cdc04574/savanastigmata-sys/what-youd-do-with-your-last-100/rank.svg)](https://make.fun/bounty/u-quick-wren-74-4139-what-you-d-do-with-your-last-100-cdc04574/leaderboard?utm_source=github&utm_medium=readme&utm_campaign=u-quick-wren-74-4139-what-you-d-do-with-your-last-100-cdc04574)
 [![reward](https://make.fun/badge/u-quick-wren-74-4139-what-you-d-do-with-your-last-100-cdc04574/savanastigmata-sys/what-youd-do-with-your-last-100/reward.svg)](https://make.fun/bounty/u-quick-wren-74-4139-what-you-d-do-with-your-last-100-cdc04574?utm_source=github&utm_medium=readme&utm_campaign=u-quick-wren-74-4139-what-you-d-do-with-your-last-100-cdc04574)
 
-One line, 280 characters at most: exactly what you would spend your last hundred dollars on and why. This entry spends all of it — $62 on groceries, $28 on gas, and $10 on a birthday cake for my daughter — because the last $100 isn't for a dream, it's for one more week where my kid doesn't notice we're broke.
+One line, at most 280 characters: what you would do with your last $100, and why. This one accounts for every dollar — $62 on groceries, $28 on gas, $10 on a birthday cake for my daughter — because the last $100 is not for a dream. It buys one more week where my kid does not notice we are broke.
 
 ## Run it
 
